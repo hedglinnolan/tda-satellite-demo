@@ -14,9 +14,10 @@ The demo uses **superlevelset persistent homology** on grayscale image patches (
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/tda-satellite-demo.git
+git clone https://github.com/<YOUR_GITHUB_USERNAME>/tda-satellite-demo.git
 cd tda-satellite-demo
 ```
+(Replace `<YOUR_GITHUB_USERNAME>` with your GitHub username after you create the repo.)
 
 ### 2. Create a virtual environment (recommended)
 

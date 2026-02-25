@@ -14,12 +14,12 @@ The project is already committed locally. Create the repo on GitHub and push:
 2. **Add the remote and push** (in this project folder):
 
    ```bash
-   git remote add origin https://github.com/YOUR_USERNAME/tda-satellite-demo.git
+   git remote add origin https://github.com/<YOUR_GITHUB_USERNAME>/tda-satellite-demo.git
    git branch -M main
    git push -u origin main
    ```
 
-   Replace `YOUR_USERNAME` with your GitHub username.
+   Replace `<YOUR_GITHUB_USERNAME>` with your GitHub username.
 
 ## Option B: Using GitHub CLI (if you install it later)
 
